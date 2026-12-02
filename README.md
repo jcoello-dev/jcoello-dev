@@ -17,9 +17,11 @@
 
 
 <p align="center">
-  <img src="https://github.com/jesuscoello-dev/jesuscoello-dev/blob/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
+  <img
+    src="https://raw.githubusercontent.com/jcoello-dev/jcoello-dev/output/github-contribution-grid-snake-dark.svg"
+    alt="GitHub Contribution Snake Dark"
+  />
 </p>
-
 
 <div align="center">
 

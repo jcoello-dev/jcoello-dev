@@ -5,17 +5,23 @@
 <!--h1 without bottom border-->
 <div id="user-content-toc">
   <ul align="center">
-    <summary><h1 style="display: inline-block">Hi 👋, I'm Jesús</h1></summary>
+    <summary><h1 style="display: inline-block">Hi, I'm Jesús👋</h1></summary>
   </ul>
 </div>
 
 
-<!--- snake -->
-<div align="center">
-  <img  src="https://github.com/1999AZZAR/1999AZZAR/blob/readme/resources/img/grid-snake.svg"
-       alt="snake" /></a>
-</div>
+<!--- snake and counter -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=jesuscoello-dev&style=plastic&color=blueviolet" alt="Profile Views"/>
+</p>
 
+
+<p align="center">
+  <img src="https://github.com/jesuscoello-dev/jesuscoello-dev/blob/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
+</p>
+
+
+<div align="center">
 
 <!--h2 without bottom border-->
 <div id="user-content-toc">
